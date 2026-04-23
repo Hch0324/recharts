@@ -1,0 +1,10 @@
+﻿--- init/ection_issue_output\final\package-lock.json
++++ final/ection_issue_output\final\package-lock.json
+@@ -1,10 +1,10 @@
+...
+
+--- init/ection_issue_output\final\src\index.ts
++++ final/ection_issue_output\final\src\index.ts
+@@ -1,10 +1,10 @@
+...
+
